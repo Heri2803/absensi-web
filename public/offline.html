@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tidak ada koneksi — Absensi</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+            display: flex; align-items: center; justify-content: center;
+            min-height: 100vh; margin: 0; background: #f9fafb; color: #374151;
+            padding: 1.5rem; text-align: center;
+        }
+        .box { max-width: 22rem; }
+        h1 { font-size: 1.25rem; margin: 0 0 .75rem; color: #111827; }
+        p { font-size: .9rem; line-height: 1.6; margin: 0 0 1.25rem; }
+        button {
+            background: #4f46e5; color: #fff; border: 0; border-radius: .375rem;
+            padding: .625rem 1.25rem; font-size: .875rem; cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Tidak ada koneksi</h1>
+        <p>
+            Halaman ini butuh internet. Data absensi tidak disimpan offline supaya
+            Anda tidak melihat informasi yang sudah tidak berlaku.
+        </p>
+        <button onclick="location.reload()">Coba Lagi</button>
+    </div>
+</body>
+</html>
