@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Menyembunyikan elemen Alpine sampai komponennya diinisialisasi, supaya
+   konten yang seharusnya tersembunyi tidak berkedip saat halaman dimuat. */
+[x-cloak] {
+    display: none !important;
+}
+
+/* Panel & kontrol Leaflet punya z-index tinggi bawaan dan bisa menimpa
+   dropdown navigasi Breeze. */
+.leaflet-container {
+    z-index: 0;
+}
